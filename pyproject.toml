@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paletto"
+version = "1.0.0"
+description = "Pull a polished color palette from any image, right in your terminal."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = ["Pillow>=9.0"]
+
+[project.scripts]
+paletto = "paletto.cli:main"
+
+[tool.setuptools]
+packages = ["paletto"]
